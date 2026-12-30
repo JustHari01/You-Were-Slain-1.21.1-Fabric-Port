@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "youwereslain",
+  "version": "${version}",
+  "name": "You Were Slain (UNOFFICIAL)",
+  "description": "Customize the death screen unlike ever before!",
+  "authors": [
+    "Superkat32"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/You-Were-Slain-1.21.1-Fabric-Port",
+    "homepage": "https://modrinth.com/mod/you-were-slain"
+  },
+  "license": "MIT",
+  "icon": "assets/youwereslain/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "net.superkat.youwereslain.YouWereSlainMain"
+    ],
+    "client": [
+      "net.superkat.youwereslain.YouWereSlainClient"
+    ],
+    "modmenu": [
+      "net.superkat.youwereslain.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "youwereslain.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabricloader": ">=0.16.14",
+    "yet_another_config_lib_v3": ">=3.5.0"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

@@ -1,0 +1,3 @@
+You Were Slain by Superkat32, MIT.
+Original source https://github.com/Superkat32/YouWereSlain/tree/739c9232c0cce10bba8deef324882b8e0434f089
+Modified by JustHari01 for Fabric 1.21.1 with updated death screen hooks, timer handling, HUD restoration and config dependencies.
